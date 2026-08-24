@@ -1,0 +1,5 @@
+What is Node.js?
+
+Node.js is a free, open-source runtime environment that lets you run JavaScript outside a web browser, usually on a server. It is built on Chrome's V8 JavaScript engine and uses an event-driven, non-blocking approach, making it efficient for applications that handle many simultaneous connections.
+
+Node.js is commonly used to build web servers, APIs, real-time applications, command-line tools, and backend services. It also includes npm, the Node Package Manager, which provides access to thousands of reusable JavaScript packages.
